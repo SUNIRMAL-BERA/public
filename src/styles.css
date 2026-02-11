@@ -1,0 +1,59 @@
+
+@import '@angular/material/prebuilt-themes/indigo-pink.css';
+@import '@angular/cdk/overlay-prebuilt.css';
+
+/* App Layout */
+.pwc-app {
+  min-height: 100vh;
+  background-color: #f5f6f8;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header - Strong PwC Orange */
+.pwc-header {
+  background-color: #d04a02;  /* PwC orange */
+  color: white;
+  padding: 16px 28px;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+/* Tabs Container */
+.pwc-tabs {
+  display: flex;
+  background-color: #ffffff;
+  border-bottom: 2px solid #e5e7eb;
+  padding-left: 28px;
+}
+
+/* Tab Links */
+.pwc-tabs a {
+  padding: 14px 22px;
+  text-decoration: none;
+  color: #555;
+  font-weight: 500;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s ease;
+}
+
+/* Hover */
+.pwc-tabs a:hover {
+  color: #d04a02;
+}
+
+/* Active Tab */
+.pwc-tabs a.active {
+  border-bottom: 3px solid #d04a02;
+  color: #000;
+  font-weight: 600;
+}
+
+/* Main Content */
+.pwc-main {
+  padding: 28px;
+  background-color: #ffffff;
+}
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }

@@ -1,0 +1,49 @@
+.page-title {
+  font-size: 20px;
+  margin-bottom: 16px;
+  font-weight: 600;
+}
+
+.dividend-grid {
+  display: grid;
+  grid-template-columns: 220px repeat(auto-fit, minmax(220px, 1fr));
+  border: 1px solid #d1d5db;
+  background-color: #f9fafb;
+}
+
+.attribute-column,
+.dividend-column {
+  border-right: 1px solid #d1d5db;
+}
+
+.header-cell {
+  background-color: #e5e7eb;
+  padding: 10px;
+  font-weight: 600;
+  border-bottom: 1px solid #d1d5db;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cell {
+  padding: 10px;
+  border-bottom: 1px solid #e5e7eb;
+  background-color: #ffffff;
+  font-size: 14px;
+}
+
+.attribute-column .cell {
+  background-color: #f3f4f6;
+  font-weight: 500;
+}
+
+.edit-icon {
+  font-size: 13px;
+  cursor: pointer;
+  color: #475569;
+}
+
+.edit-icon:hover {
+  color: #1e293b;
+}

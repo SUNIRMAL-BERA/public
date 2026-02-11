@@ -1,0 +1,51 @@
+<h2 class="page-title">Dividends Paid</h2>
+
+
+<div class="pwc-page">
+
+  <div class="pwc-page-header">
+    <h1>Dividends Paid</h1>
+    <button class="pwc-primary-btn">+ Add Dividend Paid</button>
+  </div>
+
+
+<div class="dividend-grid">
+
+  <!-- Attribute column -->
+  <div class="attribute-column">
+    <div class="header-cell">Attributes</div>
+    <div class="cell">Date</div>
+    <div class="cell">Currency</div>
+    <div class="cell">Amount</div>
+    <div class="cell">Paid on equity class</div>
+    <div class="cell">Claim additional UFT</div>
+    <div class="cell">Pre-acquisition surplus</div>
+    <div class="cell">Return of capital</div>
+  </div>
+
+  <!-- Dividend columns -->
+  <div
+    class="dividend-column"
+    *ngFor="let d of dividends"
+  >
+    <div class="header-cell">
+      {{ d.title }}
+      <span class="edit-icon">✎</span>
+    </div>
+
+    <div class="cell">{{ d.date }}</div>
+    <div class="cell">{{ d.currency }}</div>
+    <div class="cell">{{ d.amount }}</div>
+    <div class="cell">{{ d.equityClass }}</div>
+    <div class="cell">{{ d.uft }}</div>
+    <div class="cell">{{ d.preAcq }}</div>
+    <div class="cell">{{ d.roc }}</div>
+  </div>
+
+</div>
+
+
+
+</div>
+
+

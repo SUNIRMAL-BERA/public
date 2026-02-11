@@ -1,0 +1,27 @@
+:host {
+  display: block;
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Make form fields full width */
+.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+/* Dialog title */
+h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Action buttons */
+.dialog-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
